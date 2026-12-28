@@ -26,11 +26,10 @@ jobs:
       # The output branch always holds one commit, so main stays protected and its history stays clean.
       - name: Publish them to the output branch
         run: |
-          cp -r .git dist/.git
-          cd dist
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git checkout --orphan output
-          git add --all .
+          git switch --orphan output
+          mv dist/*.svg .
+          git add *.svg
           git commit --quiet -m 'Update the profile numbers'
           git push --force origin output
