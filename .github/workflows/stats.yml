@@ -1,0 +1,36 @@
+name: Update profile numbers
+
+on:
+  schedule:
+    - cron: '17 19 * * *' # 01:17 in Bangladesh
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['assets/hero*.svg', 'scripts/**', '.github/workflows/stats.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-numbers
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the pictures with today's numbers
+        run: node scripts/update-stats.mjs dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+      # The output branch always holds one commit, so main stays protected and its history stays clean.
+      - name: Publish them to the output branch
+        run: |
+          cp -r .git dist/.git
+          cd dist
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout --orphan output
+          git add --all .
+          git commit --quiet -m 'Update the profile numbers'
+          git push --force origin output
