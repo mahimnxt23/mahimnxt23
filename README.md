@@ -5,14 +5,14 @@
 <picture><source media="(max-width: 600px)" srcset="assets/cmd-traceroute-phone.svg"><img src="assets/cmd-traceroute.svg" width="100%" align="top" alt="1 brief goals and deadline 2 scope features, timeline 3 build website or app 4 * * * awaiting final logo 5 deploy server, DNS and SSL 6 handover live and documented"></picture>
 </details>
 
-<details>
+<details open>
 <summary><code>% brew list</code></summary>
-<picture><source media="(max-width: 600px)" srcset="assets/cmd-brew-phone.svg"><img src="assets/cmd-brew.svg" width="100%" align="top" alt="frontend React, Next.js, Astro, TypeScript, Tailwind mobile React Native, Expo backend Node.js, NestJS, Python, PHP automation Python, Playwright, Scrapy database PostgreSQL, MySQL, MongoDB cms WordPress, WooCommerce, Shopify, Webflow 3d/motion Three.js, GSAP, Motion servers Linux, Nginx, Apache, SSL dns Cloudflare, PRO ISP"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/cmd-brew-phone.svg"><img src="assets/cmd-brew.svg" width="100%" align="top" alt="frontend React, Next.js, Astro, TypeScript, Tailwind mobile React Native, Expo backend Node.js, NestJS, Python, PHP automation Python, Playwright, Scrapy database PostgreSQL, MySQL, MongoDB cms WordPress, WooCommerce, Shopify 3d/motion Three.js, GSAP, Motion servers Linux, Nginx, Apache, SSL dns Cloudflare, PRO ISP"></picture>
 </details>
 
 <details>
 <summary><code>% whois mahi</code></summary>
-<picture><source media="(max-width: 600px)" srcset="assets/cmd-whois-phone.svg"><img src="assets/cmd-whois.svg" width="100%" align="top" alt="created: 2021 registrar: self-taught freelance: since 2024 services: web, mobile, servers expires: not scheduled"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/cmd-whois-phone.svg"><img src="assets/cmd-whois.svg" width="100%" align="top" alt="started: 2021 registrar: self-taught freelance: since 2024 services: web, mobile, servers expires: not scheduled"></picture>
 </details>
 
 <details>
