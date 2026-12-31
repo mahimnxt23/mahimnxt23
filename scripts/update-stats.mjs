@@ -3,9 +3,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const LOGIN = 'mahimnxt23';
-// Merged pull requests in private repositories, counted by hand on 2026-12-29.
+// Merged pull requests in private repositories, counted by hand on 2026-12-31.
 // The job has no access to private repositories, so it counts the public ones and adds this.
-const PRIVATE_MERGED = 289;
+const PRIVATE_MERGED = 355;
 
 const query = `query($login: String!, $search: String!) {
   user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } } }
